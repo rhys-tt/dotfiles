@@ -1,0 +1,17 @@
+[user]
+    name = rhys
+    email = 3205837209@qq.com
+
+[core]
+    # 设置 Git 默认的文本编辑器为 nano（或者 vim）
+    editor = nano
+    # 自动处理 Windows 和 Linux 的换行符转换（对 WSL 用户非常重要）
+    autocrlf = input
+
+[color]
+    # 让 git status, git diff 等命令的输出带有漂亮的颜色
+    ui = auto
+
+[init]
+    # 设置新建仓库时的默认分支名为 main（顺应 GitHub 的潮流）
+    defaultBranch = main
